@@ -42,7 +42,7 @@ Run the following commands from the main FraudLens_M3 folder.
 ### Training
 
 ```cmd
-python M3_Code\Mohammed_AAE_M3.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 20 --seed 42 --hidden 48 --latent 12 --batch-size 256 --lr 0.001 --adv-weight 0.01 --reconstruction mse --device cpu --out M3_Results\AAE_M3_20Epochs_Seed42
+python M3_Code\Mohammed_AAE_M3.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 20 --seed 42 --hidden 48 --latent 12 --batch-size 256 --lr 0.001 --adv-weight 0.01 --reconstruction mse --device cpu --out M3_Results\AAE_M3_20Epochs_Seed42
 ```
 
 ### Inference Time

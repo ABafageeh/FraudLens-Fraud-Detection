@@ -20,7 +20,7 @@ OUTPUT_DIR = "M3_Results/HGNN_Inference"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 torch.set_num_threads(2)
 
-df = load("ieee-fraud-detection (1).zip", 590540)
+df = load("ieee-fraud-detection.zip", 590540)
 x, y, t, keys, a, b = prepare(df)
 nbr = build_past_neighbors(keys, t, a, b, 3)
 

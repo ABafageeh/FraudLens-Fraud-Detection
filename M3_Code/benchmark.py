@@ -9,7 +9,7 @@ import torch
 from sklearn.metrics import average_precision_score
 
 ROOT=os.path.dirname(os.path.abspath(__file__))
-DATA=os.path.join(ROOT,'ieee-fraud-detection (1).zip')
+DATA=os.path.join(ROOT,'ieee-fraud-detection.zip')
 EXPERIMENTS=[
  ('Abdullah_ANN.py','Abdullah_Full_Results','ann'),
  ('Fahad_CNN.py','Fahad_Full_Results','cnn'),
