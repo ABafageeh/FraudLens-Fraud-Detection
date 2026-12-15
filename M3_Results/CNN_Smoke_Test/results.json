@@ -1,0 +1,36 @@
+{
+  "model": "CNN_Grouped",
+  "rows": 12000,
+  "split": [
+    8400,
+    1800,
+    1800
+  ],
+  "test_fraud_count": 58,
+  "epochs": 1,
+  "auprc": 0.042566502037604266,
+  "precision": 0.034408602150537634,
+  "recall": 0.5517241379310345,
+  "f1": 0.06477732793522267,
+  "confusion_matrix": [
+    [
+      844,
+      898
+    ],
+    [
+      26,
+      32
+    ]
+  ],
+  "threshold": 0.28321120142936707,
+  "parameters": 4993,
+  "training_seconds": 0.63,
+  "losses": [
+    0.0836798640137369
+  ],
+  "seed": 42,
+  "device": "cuda",
+  "accuracy": 0.4866666666666667,
+  "roc_auc": 0.5469832534938042,
+  "peak_training_gpu_mib": 17.17822265625
+}

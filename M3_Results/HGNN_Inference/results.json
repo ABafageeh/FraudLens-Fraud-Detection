@@ -1,0 +1,55 @@
+{
+  "parameters": 15745,
+  "parameter_memory_kib": 61.50390625,
+  "model_file_size_kib": 65.21875,
+  "inference_results": [
+    {
+      "device": "cpu",
+      "batch_size": 1,
+      "mean_batch_ms": 0.7019430001309956,
+      "std_batch_ms": 0.03424892772745389,
+      "ms_per_transaction": 0.7019430001309956,
+      "transactions_per_second": 1424.61709827348
+    },
+    {
+      "device": "cpu",
+      "batch_size": 256,
+      "mean_batch_ms": 1.520096999938687,
+      "std_batch_ms": 0.22140478555360404,
+      "ms_per_transaction": 0.005937878906010496,
+      "transactions_per_second": 168410.30540177747
+    },
+    {
+      "device": "cpu",
+      "batch_size": 1024,
+      "mean_batch_ms": 3.066735000029439,
+      "std_batch_ms": 0.23911334783991647,
+      "ms_per_transaction": 0.002994858398466249,
+      "transactions_per_second": 333905.60318715835
+    },
+    {
+      "device": "cuda",
+      "batch_size": 1,
+      "mean_batch_ms": 2.2276330002387112,
+      "std_batch_ms": 0.09709716364361094,
+      "ms_per_transaction": 2.2276330002387112,
+      "transactions_per_second": 448.9069787944607
+    },
+    {
+      "device": "cuda",
+      "batch_size": 256,
+      "mean_batch_ms": 2.3468710001361615,
+      "std_batch_ms": 0.05710085861895172,
+      "ms_per_transaction": 0.00916746484428188,
+      "transactions_per_second": 109081.41094467796
+    },
+    {
+      "device": "cuda",
+      "batch_size": 1024,
+      "mean_batch_ms": 2.3821069999758038,
+      "std_batch_ms": 0.07168544802120154,
+      "ms_per_transaction": 0.002326276367163871,
+      "transactions_per_second": 429871.53810068197
+    }
+  ]
+}

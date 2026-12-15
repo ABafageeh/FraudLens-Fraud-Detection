@@ -1,0 +1,62 @@
+[
+  {
+    "device": "cpu",
+    "hardware": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+    "batch_size": 1,
+    "mean_batch_latency_ms": 0.07872790003602859,
+    "median_latency_ms": 0.0779999973019585,
+    "p95_latency_ms": 0.08309999975608662,
+    "ms_per_transaction": 0.07872790003602859,
+    "transactions_per_second": 12701.977310996048
+  },
+  {
+    "device": "cpu",
+    "hardware": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+    "batch_size": 256,
+    "mean_batch_latency_ms": 0.1306747997587081,
+    "median_latency_ms": 0.12930000229971483,
+    "p95_latency_ms": 0.13500000204658136,
+    "ms_per_transaction": 0.0005104484365574535,
+    "transactions_per_second": 1959061.7354892122
+  },
+  {
+    "device": "cpu",
+    "hardware": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+    "batch_size": 1024,
+    "mean_batch_latency_ms": 0.27061869991302956,
+    "median_latency_ms": 0.23270000383490697,
+    "p95_latency_ms": 0.3595550013415049,
+    "ms_per_transaction": 0.00026427607413381793,
+    "transactions_per_second": 3783921.807063183
+  },
+  {
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 2060",
+    "batch_size": 1,
+    "mean_batch_latency_ms": 0.2838890000493848,
+    "median_latency_ms": 0.2813000028254464,
+    "p95_latency_ms": 0.29541500116465613,
+    "ms_per_transaction": 0.2838890000493848,
+    "transactions_per_second": 3522.503513084487
+  },
+  {
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 2060",
+    "batch_size": 256,
+    "mean_batch_latency_ms": 0.28886689999490045,
+    "median_latency_ms": 0.2870999960578047,
+    "p95_latency_ms": 0.29890999867348,
+    "ms_per_transaction": 0.0011283863281050799,
+    "transactions_per_second": 886221.3012446886
+  },
+  {
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 2060",
+    "batch_size": 1024,
+    "mean_batch_latency_ms": 0.28585469998506596,
+    "median_latency_ms": 0.28064999787602574,
+    "p95_latency_ms": 0.3024100031325361,
+    "ms_per_transaction": 0.000279154980454166,
+    "transactions_per_second": 3582239.5085807485
+  }
+]

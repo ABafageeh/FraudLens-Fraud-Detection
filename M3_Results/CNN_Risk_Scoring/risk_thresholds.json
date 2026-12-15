@@ -1,0 +1,14 @@
+{
+    "model": "CNN_Ablation_NoDilation_BCE_Seed42",
+    "threshold_source": "validation",
+    "threshold_method": "score quantiles",
+    "low_upper": 0.025129906833171844,
+    "elevated_upper": 0.09312503784894943,
+    "high_upper": 0.3926937162876127,
+    "actions": {
+        "LOW": "Approve",
+        "ELEVATED": "Approve and flag",
+        "HIGH": "Additional authentication",
+        "CRITICAL": "Decline and investigate"
+    }
+}

@@ -1,0 +1,5 @@
+Risk Level,Transactions,Fraud Cases,Legitimate Cases,Fraud Rate (%),Action
+LOW,68870,1054,67816,1.53,Approve
+ELEVATED,14926,736,14190,4.93,Approve and flag
+HIGH,3726,641,3085,17.2,Additional authentication
+CRITICAL,1059,652,407,61.57,Decline and investigate

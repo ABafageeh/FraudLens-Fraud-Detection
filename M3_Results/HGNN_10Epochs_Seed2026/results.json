@@ -1,0 +1,60 @@
+{
+  "model": "Sha2025_paper_based_HGNN",
+  "replication_status": "paper-based, not exact author reproduction",
+  "rows": 590540,
+  "split": [
+    413378,
+    88581,
+    88581
+  ],
+  "epochs": 10,
+  "seed": 2026,
+  "test_fraud_count": 3083,
+  "accuracy": 0.9529808875492487,
+  "auc_roc": 0.8256197152510154,
+  "auprc": 0.29279221372090997,
+  "precision": 0.3244646333549643,
+  "recall": 0.3243593902043464,
+  "f1": 0.32441200324412,
+  "confusion_matrix": [
+    [
+      83416,
+      2082
+    ],
+    [
+      2083,
+      1000
+    ]
+  ],
+  "threshold": 0.8835760951042175,
+  "parameters": 15745,
+  "training_seconds": 98.28964260000066,
+  "inference_ms_per_transaction": 0.009032202148429036,
+  "losses": [
+    1.0506921976343397,
+    0.9555986096984461,
+    0.9208311997146429,
+    0.8951409741820935,
+    0.8745240376645197,
+    0.85798833515991,
+    0.8441964009782478,
+    0.8319155705418011,
+    0.8179780804335887,
+    0.8066627010841487
+  ],
+  "relation_types": [
+    "card",
+    "email",
+    "address",
+    "product"
+  ],
+  "neighbors_per_relation": 3,
+  "lambda_decay_per_day": 0.02,
+  "smote_used": false,
+  "published_reference": {
+    "accuracy": 0.947,
+    "auc_roc": 0.921,
+    "parameters": 3900000
+  },
+  "method_notes": "Historical card, email, address and product relations. Training-only preprocessing and weighted BCE. No SMOTE."
+}

@@ -1,0 +1,21 @@
+transaction_id,actual_label,risk_score,risk_band,recommended_action
+3540673,0.0,0.025127314,LOW,Approve
+3575383,0.0,0.025126835,LOW,Approve
+3554769,0.0,0.025126806,LOW,Approve
+3505294,0.0,0.025123565,LOW,Approve
+3548808,0.0,0.02512228,LOW,Approve
+3535494,0.0,0.0931196,ELEVATED,Approve and flag
+3515821,0.0,0.09311954,ELEVATED,Approve and flag
+3553129,0.0,0.09311918,ELEVATED,Approve and flag
+3575297,0.0,0.093110904,ELEVATED,Approve and flag
+3524281,0.0,0.09308251,ELEVATED,Approve and flag
+3502116,0.0,0.39195758,HIGH,Additional authentication
+3507737,0.0,0.39189625,HIGH,Additional authentication
+3539378,0.0,0.39152202,HIGH,Additional authentication
+3539903,0.0,0.39149532,HIGH,Additional authentication
+3570068,0.0,0.39087096,HIGH,Additional authentication
+3575678,1.0,0.9964498,CRITICAL,Decline and investigate
+3499603,1.0,0.995956,CRITICAL,Decline and investigate
+3523525,1.0,0.99501294,CRITICAL,Decline and investigate
+3562833,1.0,0.9945333,CRITICAL,Decline and investigate
+3540433,1.0,0.99437755,CRITICAL,Decline and investigate
