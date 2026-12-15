@@ -23,7 +23,7 @@ We used all 590,540 transactions with a chronological
 70% training, 15% validation and 15% testing split.
 
 Place the original dataset ZIP in the project folder as:
-ieee-fraud-detection (1).zip
+ieee-fraud-detection.zip
 
 ## Installation
 
@@ -43,23 +43,23 @@ to avoid overwriting the submitted results.
 
 ### ANN
 
-python M3_Code/Abdullah_ANN_M3.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 40 --seed 42 --device cuda --out Rerun_ANN
+python M3_Code/Abdullah_ANN_M3.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 40 --seed 42 --device cuda --out Rerun_ANN
 
 ### CNN
 
-python M3_Code/Fahad_CNN_Ablation.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 10 --seed 42 --device cuda --loss bce --no-dilation --out Rerun_CNN
+python M3_Code/Fahad_CNN_Ablation.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 10 --seed 42 --device cuda --loss bce --no-dilation --out Rerun_CNN
 
 ### GRU
 
-python M3_Code/Majed_GRU_M3.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 20 --seed 42 --loss bce --mask-attention --out Rerun_GRU
+python M3_Code/Majed_GRU_M3.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 20 --seed 42 --loss bce --mask-attention --out Rerun_GRU
 
 ### AAE
 
-python M3_Code/Mohammed_AAE_M3.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 20 --seed 42 --device cpu --out Rerun_AAE
+python M3_Code/Mohammed_AAE_M3.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 20 --seed 42 --device cpu --out Rerun_AAE
 
 ### HGNN
 
-python M3_Code/Abdulwadod_Paper_Based_HGNN.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 10 --seed 42 --out Rerun_HGNN
+python M3_Code/Abdulwadod_Paper_Based_HGNN.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 10 --seed 42 --out Rerun_HGNN
 
 The HGNN is a paper-based implementation, not an exact
 reproduction of the original authors' implementation.
