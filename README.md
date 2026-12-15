@@ -1,4 +1,4 @@
-# FraudLens — Milestone 3
+# FraudLens — Fraud Detection
 
 A university team project exploring deep-learning approaches to financial transaction fraud detection using the **IEEE-CIS Fraud Detection** dataset.
 
