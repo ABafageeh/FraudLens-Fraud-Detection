@@ -42,7 +42,7 @@ The project uses the **IEEE-CIS Fraud Detection** dataset from Kaggle:
 The dataset is **not included** in this repository. Download it from Kaggle and place the original dataset ZIP in the project root. The scripts shown below use this filename:
 
 ```text
-ieee-fraud-detection (1).zip
+ieee-fraud-detection.zip
 ```
 
 Do not commit the dataset or other private/raw data to the repository.
@@ -79,31 +79,31 @@ The following commands are the project run commands. They write new outputs to s
 ### ANN
 
 ```bash
-python M3_Code/Abdullah_ANN_M3.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 40 --seed 42 --device cuda --out Rerun_ANN
+python M3_Code/Abdullah_ANN_M3.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 40 --seed 42 --device cuda --out Rerun_ANN
 ```
 
 ### 1D CNN
 
 ```bash
-python M3_Code/Fahad_CNN_Ablation.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 10 --seed 42 --device cuda --loss bce --no-dilation --out Rerun_CNN
+python M3_Code/Fahad_CNN_Ablation.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 10 --seed 42 --device cuda --loss bce --no-dilation --out Rerun_CNN
 ```
 
 ### GRU
 
 ```bash
-python M3_Code/Majed_GRU_M3.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 20 --seed 42 --loss bce --mask-attention --out Rerun_GRU
+python M3_Code/Majed_GRU_M3.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 20 --seed 42 --loss bce --mask-attention --out Rerun_GRU
 ```
 
 ### Adversarial Autoencoder
 
 ```bash
-python M3_Code/Mohammed_AAE_M3.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 20 --seed 42 --device cpu --out Rerun_AAE
+python M3_Code/Mohammed_AAE_M3.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 20 --seed 42 --device cpu --out Rerun_AAE
 ```
 
 ### HGNN
 
 ```bash
-python M3_Code/Abdulwadod_Paper_Based_HGNN.py --zip "ieee-fraud-detection (1).zip" --rows 590540 --epochs 10 --seed 42 --out Rerun_HGNN
+python M3_Code/Abdulwadod_Paper_Based_HGNN.py --zip "ieee-fraud-detection.zip" --rows 590540 --epochs 10 --seed 42 --out Rerun_HGNN
 ```
 
 **Note:** The example commands use the CUDA device for ANN and CNN. Change the device argument as appropriate for your hardware and the options supported by each script.
